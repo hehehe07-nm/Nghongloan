@@ -81,9 +81,21 @@
             border-radius: 15px;
         }
 
-        .music audio {
+        /* MEDIA */
+        .media-box{
+            text-align: center;
+        }
+
+        .media-box video{
             width: 100%;
-            margin-top: 10px;
+            max-width: 700px;
+            border-radius: 15px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+            margin-bottom: 15px;
+        }
+
+        .media-box audio{
+            width: 80%;
         }
 
         /* FOOTER */
@@ -100,6 +112,7 @@
     <!-- MENU -->
     <nav>
         <a href="#gioithieu">Giới thiệu</a>
+        <a href="#media">Video & Audio</a>
         <a href="#sothich">Sở thích</a>
         <a href="#kynang">Kỹ năng</a>
         <a href="#hoatdong">Hoạt động</a>
@@ -132,15 +145,31 @@
             </div>
         </div>
 
+        <!-- VIDEO & AUDIO -->
+        <div class="section media-box" id="media">
+            <h2> Video & Audio giới thiệu</h2>
+
+            <video controls autoplay muted loop>
+                <source src="7480469932139.mp4" type="video/mp4">
+                Trình duyệt không hỗ trợ video.
+            </video>
+
+            <audio controls>
+                <source src="chao_thay_va_cac_ban_hom_nay_em_se_gioi_thieu_8b9fd0d4-9d77-4ded-aee1-d9a7a1035398_1.mp3" type="audio/mpeg">
+                Trình duyệt không hỗ trợ audio.
+            </audio>
+        </div>
+
         <!-- SỞ THÍCH -->
         <div class="section" id="sothich">
             <h2> Sở thích</h2>
 
-            <h3> Vẽ tranh- vẽ tác phẩm Tràng Giang</h3>
+            <h3> Vẽ tranh – vẽ tác phẩm Tràng Giang</h3>
             <p>
                 Vẽ tranh là một phần của con người em.  
                 Em dùng những nét vẽ để sáng tạo, giúp bản thân có thêm động lực bước tiếp.
             </p>
+
             <div class="gallery">
                 <img src="https://i.postimg.cc/xTBGn5cc/FB-IMG-1765700518611.jpg">
             </div>
@@ -148,49 +177,44 @@
             <h3> Âm nhạc</h3>
             <p>
                 Âm nhạc là linh hồn cũng như người bạn đồng hành  
-                trên chặng đường cô đơn và lạc lối, là thứ vực dậy tinh thần trong chính em.
+                trên chặng đường cô đơn và lạc lối.
             </p>
 
-            <div class="music">
-                 <p>Cry For Me</p>
-                 <p>
-                 <a 
-                 href="https://www.youtube.com/embed/72hp9Bqfpz4"
-                 target="-blank"> 
-                    Cry For Me - Michita ft.Ami
-                 </a>
-                 </p>   
-            </div>
+            <p>
+                <a href="https://www.youtube.com/embed/72hp9Bqfpz4" target="_blank">
+                    Cry For Me – Michita ft. Ami
+                </a>
+            </p>
 
             <h3> Thể thao</h3>
             <p>
-                Cầu lông và chạy bộ là những bộ môn em rất yêu thích.  
-                Em cảm thấy nhiều năng lượng và hạnh phúc khi chơi.
+                Cầu lông và chạy bộ là những bộ môn em rất yêu thích.
             </p>
         </div>
 
         <!-- KỸ NĂNG -->
         <div class="section" id="kynang">
             <h2> Kỹ năng</h2>
-            <h3>Viết lách</h3>
+            <h3> Viết lách</h3>
             <p>
-                Vào thời gian rảnh và khi có tâm trạng,  
-                em hay sáng tác những câu chuyện về cuộc sống đời thường.  
-                Điều đó giúp em giảm áp lực và có một khoảng thời gian yên lặng  
-                để nhìn về chính mình.
+                Em hay sáng tác những câu chuyện đời thường  
+                để giảm áp lực và lắng nghe chính mình.
             </p>
         </div>
+
         <!-- HOẠT ĐỘNG -->
         <div class="section" id="hoatdong">
-             <h2> Hoạt động</h2>
+            <h2> Hoạt động</h2>
 
-             <img src="https://i.postimg.cc/bvktyf4R/IMG-20251214-123417.jpg" style="width:300px; border-radius:15px;">
+            <img src="https://i.postimg.cc/bvktyf4R/IMG-20251214-123417.jpg"
+                 style="width:300px; border-radius:15px;">
 
-             <p style="margin-top:15px; font-size:18px;">
-               Ngày 20/10 cùng cô và các bạn 
-             </p>
-       </div>
-       </div>
+            <p style="margin-top:15px; font-size:18px;">
+                Ngày 20/10 cùng cô và các bạn
+            </p>
+        </div>
+
+    </div>
 
     <footer>
         💻 Website giới thiệu bản thân – Nguyễn Thị Hồng Loan
